@@ -8,8 +8,10 @@ type AppFixtures = {
   productPage: ProductPage;
   registerPage: RegisterPage;
 };
-
+//extending Playwright's default test and adding our custom page objects.
 export const test = base.extend<AppFixtures>({
+
+  //Create a LoginPage object and provide it to the test.
   loginPage: async ({ page }, use) => {
     await use(new LoginPage(page));
   },

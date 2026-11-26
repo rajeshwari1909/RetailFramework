@@ -1,0 +1,158 @@
+- generic [active] [ref=f39e1]:
+  - banner [ref=f39e2]:
+    - generic [ref=f39e5]:
+      - link [ref=f39e8] [cursor=pointer]:
+        - /url: /
+        - img "Website for practice automation" [ref=f39e9]
+      - list [ref=f39e12]:
+        - listitem [ref=f39e13]:
+          - link " Home" [ref=f39e14] [cursor=pointer]:
+            - /url: /
+            - generic [ref=f39e15]: 
+            - text: Home
+        - listitem [ref=f39e16]:
+          - link " Products" [ref=f39e17] [cursor=pointer]:
+            - /url: /products
+            - generic [ref=f39e18]: 
+            - text: Products
+        - listitem [ref=f39e19]:
+          - link " Cart" [ref=f39e20] [cursor=pointer]:
+            - /url: /view_cart
+            - generic [ref=f39e21]: 
+            - text: Cart
+        - listitem [ref=f39e22]:
+          - link " Signup / Login" [ref=f39e23] [cursor=pointer]:
+            - /url: /login
+            - generic [ref=f39e24]: 
+            - text: Signup / Login
+        - listitem [ref=f39e25]:
+          - link " Test Cases" [ref=f39e26] [cursor=pointer]:
+            - /url: /test_cases
+            - generic [ref=f39e27]: 
+            - text: Test Cases
+        - listitem [ref=f39e28]:
+          - link " API Testing" [ref=f39e29] [cursor=pointer]:
+            - /url: /api_list
+            - generic [ref=f39e30]: 
+            - text: API Testing
+        - listitem [ref=f39e31]:
+          - link " Video Tutorials" [ref=f39e32] [cursor=pointer]:
+            - /url: https://www.youtube.com/c/AutomationExercise
+            - generic [ref=f39e33]: 
+            - text: Video Tutorials
+        - listitem [ref=f39e34]:
+          - link " Contact us" [ref=f39e35] [cursor=pointer]:
+            - /url: /contact_us
+            - generic [ref=f39e36]: 
+            - text: Contact us
+  - generic [ref=f39e38]:
+    - heading "Test Cases" [level=2] [ref=f39e41]
+    - insertion [ref=f39e43]:
+      - generic [ref=f39e46]:
+        - heading "These are topics related to the article that might interest you" [level=2] [ref=f39e48]: Discover more
+        - link "Test Case Templates" [ref=f39e49] [cursor=pointer]
+        - link "Software Testing Courses" [ref=f39e54] [cursor=pointer]
+        - link "Automation Tools Guide" [ref=f39e59] [cursor=pointer]
+    - generic [ref=f39e64]:
+      - heading "Below is the list of test Cases for you to practice the Automation. Click on the scenario for detailed Test Steps:" [level=5] [ref=f39e65]
+      - heading [level=4] [ref=f39e68]:
+        - 'link "Test Case 1: Register User" [ref=f39e69] [cursor=pointer]':
+          - /url: "#collapse1"
+    - heading [level=4] [ref=f39e73]:
+      - 'link "Test Case 2: Login User with correct email and password" [ref=f39e74] [cursor=pointer]':
+        - /url: "#collapse2"
+    - heading [level=4] [ref=f39e78]:
+      - 'link "Test Case 3: Login User with incorrect email and password" [ref=f39e79] [cursor=pointer]':
+        - /url: "#collapse3"
+    - heading [level=4] [ref=f39e83]:
+      - 'link "Test Case 4: Logout User" [ref=f39e84] [cursor=pointer]':
+        - /url: "#collapse4"
+    - heading [level=4] [ref=f39e88]:
+      - 'link "Test Case 5: Register User with existing email" [ref=f39e89] [cursor=pointer]':
+        - /url: "#collapse5"
+    - heading [level=4] [ref=f39e93]:
+      - 'link "Test Case 6: Contact Us Form" [ref=f39e94] [cursor=pointer]':
+        - /url: "#collapse6"
+    - heading [level=4] [ref=f39e98]:
+      - 'link "Test Case 7: Verify Test Cases Page" [ref=f39e99] [cursor=pointer]':
+        - /url: "#collapse7"
+    - heading [level=4] [ref=f39e103]:
+      - 'link "Test Case 8: Verify All Products and product detail page" [ref=f39e104] [cursor=pointer]':
+        - /url: "#collapse8"
+    - heading [level=4] [ref=f39e108]:
+      - 'link "Test Case 9: Search Product" [ref=f39e109] [cursor=pointer]':
+        - /url: "#collapse9"
+    - heading [level=4] [ref=f39e113]:
+      - 'link "Test Case 10: Verify Subscription in home page" [ref=f39e114] [cursor=pointer]':
+        - /url: "#collapse10"
+    - heading [level=4] [ref=f39e118]:
+      - 'link "Test Case 11: Verify Subscription in Cart page" [ref=f39e119] [cursor=pointer]':
+        - /url: "#collapse11"
+    - heading [level=4] [ref=f39e123]:
+      - 'link "Test Case 12: Add Products in Cart" [ref=f39e124] [cursor=pointer]':
+        - /url: "#collapse12"
+    - heading [level=4] [ref=f39e128]:
+      - 'link "Test Case 13: Verify Product quantity in Cart" [ref=f39e129] [cursor=pointer]':
+        - /url: "#collapse13"
+    - heading [level=4] [ref=f39e133]:
+      - 'link "Test Case 14: Place Order: Register while Checkout" [ref=f39e134] [cursor=pointer]':
+        - /url: "#collapse14"
+    - heading [level=4] [ref=f39e138]:
+      - 'link "Test Case 15: Place Order: Register before Checkout" [ref=f39e139] [cursor=pointer]':
+        - /url: "#collapse15"
+    - heading [level=4] [ref=f39e143]:
+      - 'link "Test Case 16: Place Order: Login before Checkout" [ref=f39e144] [cursor=pointer]':
+        - /url: "#collapse16"
+    - heading [level=4] [ref=f39e148]:
+      - 'link "Test Case 17: Remove Products From Cart" [ref=f39e149] [cursor=pointer]':
+        - /url: "#collapse17"
+    - heading [level=4] [ref=f39e153]:
+      - 'link "Test Case 18: View Category Products" [ref=f39e154] [cursor=pointer]':
+        - /url: "#collapse18"
+    - heading [level=4] [ref=f39e158]:
+      - 'link "Test Case 19: View & Cart Brand Products" [ref=f39e159] [cursor=pointer]':
+        - /url: "#collapse19"
+    - heading [level=4] [ref=f39e163]:
+      - 'link "Test Case 20: Search Products and Verify Cart After Login" [ref=f39e164] [cursor=pointer]':
+        - /url: "#collapse20"
+    - heading [level=4] [ref=f39e168]:
+      - 'link "Test Case 21: Add review on product" [ref=f39e169] [cursor=pointer]':
+        - /url: "#collapse21"
+    - heading [level=4] [ref=f39e173]:
+      - 'link "Test Case 22: Add to cart from Recommended items" [ref=f39e174] [cursor=pointer]':
+        - /url: "#collapse22"
+    - heading [level=4] [ref=f39e178]:
+      - 'link "Test Case 23: Verify address details in checkout page" [ref=f39e179] [cursor=pointer]':
+        - /url: "#collapse23"
+    - heading [level=4] [ref=f39e183]:
+      - 'link "Test Case 24: Download Invoice after purchase order" [ref=f39e184] [cursor=pointer]':
+        - /url: "#collapse24"
+    - heading [level=4] [ref=f39e188]:
+      - 'link "Test Case 25: Verify Scroll Up using ''Arrow'' button and Scroll Down functionality" [ref=f39e189] [cursor=pointer]':
+        - /url: "#collapse25"
+    - heading [level=4] [ref=f39e193]:
+      - 'link "Test Case 26: Verify Scroll Up without ''Arrow'' button and Scroll Down functionality" [ref=f39e194] [cursor=pointer]':
+        - /url: "#collapse26"
+    - generic [ref=f39e196]:
+      - heading [level=4] [ref=f39e198]:
+        - link "Feedback for Us" [ref=f39e199] [cursor=pointer]:
+          - /url: "#feedback"
+      - list [ref=f39e201]:
+        - listitem [ref=f39e202]: We have identified above scenarios and added in the list.
+        - listitem [ref=f39e203]: You can explore more test cases in the website and if you find new test scenario that is not covered in above list, do let us know. We will definitely add that in above list.
+        - listitem [ref=f39e204]:
+          - text: If you think, this website should cover up any particular feature, kindly share with us at
+          - link "feedback@automationexercise.com" [ref=f39e205] [cursor=pointer]:
+            - /url: mailto:feedback@automationexercise.com
+          - text: . We will work on that part. Your feedback matters a lot.
+  - insertion [ref=f39e207]:
+    - iframe [ref=f39e209]
+  - contentinfo [ref=f39e210]:
+    - generic [ref=f39e215]:
+      - heading "Subscription" [level=2] [ref=f39e216]
+      - generic [ref=f39e217]:
+        - textbox "Your email address" [ref=f39e218]
+        - button "" [ref=f39e219] [cursor=pointer]
+        - paragraph [ref=f39e221]: Get the most recent updates from our site and be updated your self...
+    - paragraph [ref=f39e225]: Copyright © 2021 All rights reserved
+  - text: 
